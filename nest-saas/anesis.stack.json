@@ -1,0 +1,14 @@
+{
+  "schema_version": "1",
+  "id": "nest-saas",
+  "name": "NestJS SaaS Starter",
+  "description": "NestJS backend with config, Prisma, JWT auth, Swagger docs and request validation.",
+  "template": "nest-express",
+  "addons": [
+    { "id": "nest-config", "command": "install" },
+    { "id": "nest-prisma", "command": "install" },
+    { "id": "nest-jwt-auth", "command": "install" },
+    { "id": "nest-swagger", "command": "install" },
+    { "id": "nest-validation", "command": "install" }
+  ]
+}
