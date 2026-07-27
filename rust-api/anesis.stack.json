@@ -1,0 +1,15 @@
+{
+	"$schema": "https://anesis-server.onrender.com/schema/anesis.stack.schema.json",
+	"schema_version": "1",
+	"id": "rust-api",
+	"name": "Rust API",
+	"description": "Axum with a shared AppError type, request tracing through tower-http, and a SQLx PostgreSQL pool on AppState with migrations that run at startup. Needs a reachable DATABASE_URL to boot.",
+	"version": "1.0.0",
+	"author": { "name": "Maksym Zhuk", "github": "anesis-dev" },
+	"template": "axum",
+	"addons": [
+		{ "id": "axum-error", "command": "install" },
+		{ "id": "axum-tracing", "command": "install" },
+		{ "id": "axum-sqlx", "command": "install" }
+	]
+}

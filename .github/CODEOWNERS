@@ -1,0 +1,5 @@
+# Every change needs a review from the maintainer. Registry content is executed
+# on other people's machines, so nothing lands unreviewed.
+
+*                      @Maksym-Zhuk
+/.github/              @Maksym-Zhuk

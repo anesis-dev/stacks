@@ -1,13 +1,16 @@
 {
-  "schema_version": "1",
-  "id": "nest-saas",
-  "name": "NestJS SaaS Starter",
-  "description": "NestJS backend with Prisma, JWT auth, Swagger docs and request validation.",
-  "template": "nest-express",
-  "addons": [
-    { "id": "nest-prisma-v7", "command": "install" },
-    { "id": "nest-auth-jwt", "command": "install" },
-    { "id": "nest-swagger", "command": "install" },
-    { "id": "nest-validation", "command": "install" }
-  ]
+    "$schema": "https://anesis-server.onrender.com/schema/anesis.stack.schema.json",
+    "schema_version": "1",
+    "id": "nest-saas",
+    "name": "NestJS SaaS Starter",
+    "description": "NestJS backend with Prisma, JWT auth, Swagger docs and request validation.",
+    "version": "1.0.0",
+    "author": { "name": "Maksym Zhuk", "github": "anesis-dev" },
+    "template": "nest-express",
+    "addons": [
+        { "id": "nest-prisma-v7", "command": "install" },
+        { "id": "nest-auth-jwt", "command": "install" },
+        { "id": "nest-swagger", "command": "install" },
+        { "id": "nest-validation", "command": "install" }
+    ]
 }
