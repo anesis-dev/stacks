@@ -4,7 +4,7 @@
 	"id": "react-spa",
 	"name": "React SPA",
 	"description": "React + Vite + TypeScript with Tailwind CSS v4, React Router, TanStack Query and Prettier — the set most single-page apps reach for on day one.",
-	"version": "1.0.0",
+	"version": "0.1.0",
 	"author": { "name": "Maksym Zhuk", "github": "anesis-dev" },
 	"template": "react-vite-ts",
 	"addons": [

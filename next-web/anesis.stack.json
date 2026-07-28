@@ -4,7 +4,7 @@
 	"id": "next-web",
 	"name": "Next.js Web App",
 	"description": "Next.js App Router with Tailwind CSS v4, TanStack Query wired through a client Providers component, Zustand for local state, and Prettier. No router addon — Next brings its own.",
-	"version": "1.0.0",
+	"version": "0.1.0",
 	"author": { "name": "Maksym Zhuk", "github": "anesis-dev" },
 	"template": "next",
 	"addons": [
