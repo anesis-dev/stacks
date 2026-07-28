@@ -9,8 +9,8 @@
     "template": "nest-express",
     "addons": [
         { "id": "nest-prisma-v7", "command": "install" },
+        { "id": "nest-validation", "command": "install" },
         { "id": "nest-auth-jwt", "command": "install" },
-        { "id": "nest-swagger", "command": "install" },
-        { "id": "nest-validation", "command": "install" }
+        { "id": "nest-swagger", "command": "install" }
     ]
 }
