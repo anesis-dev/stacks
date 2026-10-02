@@ -4,7 +4,7 @@
     "id": "nest-saas",
     "name": "NestJS SaaS Starter",
     "description": "NestJS backend with Prisma, JWT auth, Swagger docs and request validation.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "author": { "name": "Maksym Zhuk", "github": "anesis-dev" },
     "template": "nest-express",
     "addons": [
